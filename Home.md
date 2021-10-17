@@ -1,7 +1,17 @@
 # Publishing Your Free Blog on Wordpress.com
 To begin your blogging journey, go to the WordPress.com website. After that, establish a new blog and begin writing by following these steps:
 
-## Signup on Wordpress.com
+## Table of Content
+
+* [Signup on [Wordpress.com]](#Signup-on-[Wordpress.com]) 
+
+* [ Enter your blog information](#Enter-your-blog-information)
+
+* [ Choose an address for your blog.](#Choose-an-address-for-your-blog.)
+
+* [More Information on Setting up Your New Blog](#More-Information-on-Setting-up-Your-New-Blog)
+
+## Signup on [Wordpress.com](https://wordpress.com/)
 ![](https://www.thoughtco.com/thmb/GhVbWdEEATb5isCjkeiriIS10jA=/774x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/wordpress-new-account-5c5b54e846e0fb0001dccec0.png)
 
 1. On the WordPress home page, click Start Your Website.
